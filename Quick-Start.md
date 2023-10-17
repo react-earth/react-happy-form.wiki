@@ -1,5 +1,3 @@
-# Quick Start
-
 React Happy Form is a form state manage library, which is Simple, Easy to use, Powerful!
 
 [Click here to quick preview!](https://react-happy-form.onrender.com)
