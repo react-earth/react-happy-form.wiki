@@ -2,13 +2,13 @@ React Happy Form is a form state manage library, which is Simple, Easy to use, P
 
 [Click here to quick preview!](https://react-happy-form.onrender.com)
 
-## Install
+# Install
 
 ```bash
 npm install react-happy-form
 ```
 
-## Example
+# Example
 
 Let's use React Happy Form to build your first form!
 
